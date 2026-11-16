@@ -44,11 +44,11 @@ featured: true
 
 hugoblox:
   ids:
-    doi: 10.31219/osf.io/4wv8j_v3
+    doi: https://doi.org/10.1016/j.landig.2026.101050
 
 links:
   - type: pdf
-    url: "https://osf.io/preprints/osf/4wv8j_v4"
+    url: "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00073-7/fulltext"
 
 image:
   focal_point: ""
