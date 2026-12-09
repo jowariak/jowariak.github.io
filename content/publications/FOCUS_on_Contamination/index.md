@@ -1,5 +1,5 @@
 ---
-title: 'FOCUS on Contamination: Hydrology-Informed Noise-Aware Learning for Geospatial PFAS Mapping'
+title: 'FOCUS on Contamination: Geospatial Foundation Models and Hydrology-Informed Decision-Focused Learning for PFAs'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
@@ -20,7 +20,7 @@ authors:
  # - 'Equal contribution'
   #- 'Equal contribution'
 
-date: '2026-03-01T00:00:00Z'
+date: '2027-02-16T00:00:00Z'
 
 # Schedule page publish date (NOT publication's date).
 #publishDate: '2017-01-01T00:00:00Z'
@@ -31,10 +31,11 @@ date: '2026-03-01T00:00:00Z'
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: In *ICLR, Machine Learning for Remote Sensing [Spotlight Oral — ~ 10% acceptance,  Best Paper Award] [Under review at AAAI 2027]*
-publication_short: In *ICLR, Machine Learning for Remote Sensing [Spotlight Oral — ~ 10% acceptance,  Best Paper Award] [Under review at AAAI 2027]*
+publication: 'In *AAAI Conference on Artificial Intelligence (AAAI 2027), AI for Social Impact (AISI) Track*. Previously presented at *ICLR 2025 Workshop on Machine Learning for Remote Sensing* (Spotlight Oral, Best Paper Award).'
+publication_short: '*AAAI 2027 (AISI Track)*'
 
-abstract: Per- and polyfluoroalkyl substances (PFAS) are persistent environmental contaminants with significant public-health impacts, yet large-scale monitoring remains severely limited due to the high cost and logistical challenges of field sampling, and the difficulty of simulating their spread. As a result, scientific understanding of PFAS transport in surface waters is incomplete. At the same time, rich geospatial and satellite-derived data describing land cover, hydrology, and industrial activity are widely available, creating an opportunity for AI to integrate sparse observations with large-scale environmental context. We introduce FOCUS, a geospatial deep learning framework for PFAS contamination mapping that learns from sparse point measurements propagated over satellite-based raster data while explicitly accounting for the resulting label noise. Rather than assuming known governing equations, FOCUS incorporates priors derived from hydrological connectivity, land cover, source proximity, and sampling distance to model uncertainty in supervision. These priors are integrated into a principled noise-aware loss, yielding a robust training objective under label noise. Across extensive ablations, robustness analyses, and real-world validation, FOCUS consistently outperforms baselines including sparse segmentation, Kriging, and pollutant transport simulations, while preserving spatial coherence and scalability over large regions. Our results demonstrate how AI can support environmental science by combining large-scale geospatial data with sparse, uncertain measurements to enable reliable PFAS contamination screening in the absence of complete physical models.
+abstract: >-
+  Per- and polyfluoroalkyl substances (PFAS), or "forever chemicals," are industrial contaminants linked to cancer, liver damage, and developmental harm, which persist in the environment, humans, and animals. Due to this bioaccumulation, fish consumption is a major exposure route for humans. State agencies issue advisories for safe fish consumption, but the PFAS monitoring these rely on is costly, leaving data sparse and advisories slow to update. Meanwhile, geospatial data on land cover, hydrology, and industrial activity—the same factors that drive where PFAS spread—are relatively cheap and widely available. We introduce FOCUS (Framework for Environmental Contamination Under Sparse Supervision), a geospatial deep learning framework trained and evaluated on U.S. monitoring data to predict PFAS contamination and optimize fish-consumption advisories using widely available environmental data. FOCUS contributes (i) a newly released, multi-channel environmental raster (image) corpus, (ii) the first geospatial foundation model tailored to PFAS, so its representations capture contamination spread rather than generic land-surface appearance; (iii) a noise-aware, hydrology-informed segmentation objective that expands sparse supervision and reweights by reliability; and (iv) a decision-focused advisory head with attention that is biased by hydrologic flow topology, trained end-to-end against fish-consumption decision quality. Across classical baselines, generic Earth observation models, and ablations, FOCUS consistently improves both PFAS prediction and advisory quality across multiple years and held-out regions. Co-developed with environmental agencies, nonprofits, and water-quality researchers, and deployed publicly, FOCUS delivers screening-level PFAS guidance where physical models and monitoring data are scarce.
 
 # Summary. An optional shortened abstract.
 #summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
