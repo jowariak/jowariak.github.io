@@ -40,7 +40,7 @@ tags:
   - Human-centered AI
   - Eye-tracking study
 
-featured: true
+featured: false
 
 hugoblox:
   ids:
