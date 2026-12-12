@@ -38,7 +38,7 @@ hugoblox:
 
 links:
   - type: pdf
-    url: "https://arxiv.org/abs/2602.17605"
+    url: "https://openreview.net/forum?id=0SGmhIr9iM#discussion"
   - type: project
     url: "https://jowariak.github.io/OWL-GPS/"
 
