@@ -73,6 +73,8 @@ hugoblox:
 links:
   - type: pdf
     url: https://arxiv.org/abs/2502.14894
+  - type: project
+    url: "https://jowariak.github.io/FOCUS-AAAI-2027/"
  # - type: code
   #  url: https://github.com/HugoBlox/hugo-blox-builder
  # - type: dataset
