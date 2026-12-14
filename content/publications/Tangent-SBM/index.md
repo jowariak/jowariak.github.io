@@ -30,7 +30,7 @@ featured: true
 
 hugoblox:
   ids:
-    doi: 10.48550/arXiv.2610.02906
+    doi: https://neurips.cc/virtual/2026/loc/sydney/170312
 
 #links:
  # - type: pdf
