@@ -72,7 +72,7 @@ hugoblox:
 # Custom links
 links:
   - type: pdf
-    url: https://github.com/jowariak/jowariak.github.io/blob/main/content/publications/FOCUS_on_Contamination/paper.pdf
+    url: paper.pdf
   - type: project
     url: "https://jowariak.github.io/FOCUS-AAAI-2027/"
  # - type: code
