@@ -50,14 +50,14 @@ tags:
 featured: False
 
 # Standard identifiers for auto-linking
-#hugoblox:
- # ids:
-  #  doi: 10.1109/COINS57856.2023.10189257
+hugoblox:
+  ids:
+    doi: https://www.climatechange.ai/papers/neurips2024/17
 
 # Custom links
 links:
   - type: pdf
-    url: https://www.climatechange.ai/papers/neurips2024/17
+    url: paper (1).pdf
  # - type: code
   #  url: https://github.com/HugoBlox/hugo-blox-builder
  # - type: dataset
