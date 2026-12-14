@@ -38,7 +38,7 @@ hugoblox:
 
 links:
   - type: pdf
-    url: "https://openreview.net/forum?id=0SGmhIr9iM#discussion"
+    url: "25585_Adapting_Actively_on_the (2).pdf"
   - type: project
     url: "https://jowariak.github.io/OWL-GPS/"
 
