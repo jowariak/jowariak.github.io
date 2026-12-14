@@ -36,9 +36,9 @@ hugoblox:
  # - type: pdf
   #  url: "https://arxiv.org/abs/2610.02906"
 
-#links:
- # - type: pdf
-  #  url: "tangent-sbm.pdf"
+links:
+  - type: pdf
+    url: "150_Tangent_Schr_dinger_Bridge (2).pdf"
 
 image:
   focal_point: ""
