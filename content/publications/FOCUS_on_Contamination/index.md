@@ -72,7 +72,7 @@ hugoblox:
 # Custom links
 links:
   - type: pdf
-    url: paper.pdf
+    url: FOCUS_AAAI_2027.pdf
   - type: project
     url: "https://jowariak.github.io/FOCUS-AAAI-2027/"
  # - type: code
