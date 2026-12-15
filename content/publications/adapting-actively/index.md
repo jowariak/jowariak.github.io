@@ -34,11 +34,11 @@ featured: true
 
 hugoblox:
   ids:
-    doi: https://neurips.cc/virtual/2026/loc/atlanta/poster/156089
+    doi: https://doi.org/10.48550/arXiv.2602.17605
 
 links:
   - type: pdf
-    url: "25585_Adapting_Actively_on_the (2).pdf"
+    url: "https://neurips.cc/virtual/2026/loc/atlanta/poster/156089"
   - type: project
     url: "https://jowariak.github.io/OWL-GPS/"
 
