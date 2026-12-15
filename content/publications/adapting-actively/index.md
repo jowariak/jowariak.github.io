@@ -34,7 +34,7 @@ featured: true
 
 hugoblox:
   ids:
-    doi: 10.48550/arXiv.2602.17605
+    doi: https://neurips.cc/virtual/2026/loc/atlanta/poster/156089
 
 links:
   - type: pdf
