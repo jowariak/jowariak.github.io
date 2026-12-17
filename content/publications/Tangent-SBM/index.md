@@ -10,11 +10,11 @@ date: "2026-09-30T00:00:00Z"
 publication_types:
   - paper-conference
 
-publication: "In NeurIPS, AI for Stochastic Dynamics [Under review at ICLR 2027]"
-publication_short: "In NeurIPS, AI for Stochastic Dynamics [Under review at ICLR 2027]"
+publication: "International Conference on Learning Representations (ICLR), 2027 (Accepted)"
+publication_short: "ICLR 2027"
 
 abstract: >-
-  Diffusion Schrödinger bridges learn stochastic transports between endpoint distributions while remaining close to a reference diffusion, enabling flexible modeling of stochastic transformations between observed states. However, a learned bridge can match observed endpoint distributions while responding incorrectly when a physical condition or parameter is perturbed. We introduce Tangent-SBM, which propagates intervention sensitivities alongside trajectories of the learned conditional SDE, allowing externally supplied sensitivity information to constrain how the learned stochastic dynamics respond when u changes. When a sensitivity target is defined for each stochastic realization, we match it directly. When only the conditional mean sensitivity is known, we use two independent stochastic trajectories to match that mean without explicitly penalizing legitimate variation across trajectories. Across an analytically controlled Gaussian system, a stochastic double well, and the official PDEBench two-dimensional diffusion--reaction simulator extended with parameter interventions, Tangent-SBM consistently reduces intervention-sensitivity error. On PDEBench, it reduces directional sensitivity error by 37--44% relative to Conditional DSBM while maintaining comparable terminal-field accuracy.
+  Predicting how stochastic systems respond to changes in viscosity, reaction rates, or external forces requires costly simulations, motivating reusable learned models. Yet matching observed outcome distributions does not ensure accurate intervention responses. We introduce Tangent Schrödinger Bridge Matching (Tangent-SBM), which learns stochastic transports from endpoint observations and mechanistic sensitivities. It propagates parameter derivatives alongside trajectories and supervises them against supplied targets. For average-response targets, single-rollout squared error also penalizes response variability; our objective uses two independent rollouts to match the mean without this additional penalty. We establish conditions under which sensitivity accuracy bounds finite-change prediction error and decision regret. Across Gaussian, stochastic double-well, PDEBench reaction–diffusion, and stochastic Navier–Stokes systems, Tangent-SBM improves sensitivity and finite-change prediction over matched conditional-bridge baselines while maintaining comparable endpoint and distributional accuracy. Controls examine target correctness, response objectives, and simulator-budget allocation. In calibrated Navier–Stokes intervention selection, Tangent-SBM reduces tracking error by 53% relative to a response-supervised direct predictor and improves on no intervention in all evaluated tasks.
 
 tags:
   - Schrödinger bridges
@@ -28,17 +28,11 @@ tags:
 
 featured: true
 
-hugoblox:
-  ids:
-    doi: https://neurips.cc/virtual/2026/loc/sydney/170312
-
-#links:
- # - type: pdf
-  #  url: "https://arxiv.org/abs/2610.02906"
-
 links:
-  - type: pdf
-    url: "150_Tangent_Schr_dinger_Bridge (2).pdf"
+  - name: PDF
+    url: "54503_Tangent_Schr_dinger_Brid-2.pdf"
+  - name: NeurIPS 2026 Workshop
+    url: "https://neurips.cc/virtual/2026/loc/sydney/170312"
 
 image:
   focal_point: ""
