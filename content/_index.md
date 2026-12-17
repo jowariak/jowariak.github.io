@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: https://drive.google.com/file/d/1deS5n82rraRMMZ_fO44DZH9C68xnWEMD/view?usp=sharing
+        url: https://drive.google.com/file/d/1RhtlBfbH6vVJVX-Z8edrIJTPlhIY47C6/view?usp=drive_link
       headings:
         about: ''
         education: ''
