@@ -3,6 +3,8 @@ title: "Tangent Schrödinger Bridge Matching: Learning Stochastic Transport with
 
 authors:
   - admin
+  - Runzi Wang
+  - Chaopeng Shen
   - Elizabeth Bondi-Kelly
 
 date: "2026-09-30T00:00:00Z"
