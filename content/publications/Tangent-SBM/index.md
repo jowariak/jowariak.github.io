@@ -33,6 +33,8 @@ featured: true
 links:
   - name: PDF
     url: "54503_Tangent_Schr_dinger_Brid-2.pdf"
+  - name: Project Website
+    url: "https://jowariak.github.io/Tangent-SBM/"
   - name: NeurIPS 2026 Workshop
     url: "https://neurips.cc/virtual/2026/loc/sydney/170312"
 
